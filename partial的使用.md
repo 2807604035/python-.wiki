@@ -1,5 +1,6 @@
 引自：http://www.wklken.me/posts/2013/08/18/python-extra-functools.html
 应用：典型的，函数在执行时要带上必要的参数进行调试，然后，有时候参数可以在被调用前提前获知。这种情况下，一个函数或多个参数预先就能用上，以便函数能更少的参数进行调用。
+
 #args/keywords 调用partial时参数
 def partial(func, *args, **keywords):
     def newfunc(*fargs, **fkeywords):
